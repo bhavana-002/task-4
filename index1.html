@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CEO Style Dark Theme</title>
+  <link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+  <header>
+    <h1>CEO Multi-Tab Site 🖤</h1>
+    <nav>
+      <button class="tab-btn" data-tab="portfolio">Portfolio</button>
+      <button class="tab-btn" data-tab="todo">To-Do List</button>
+      <button class="tab-btn" data-tab="products">Products</button>
+    </nav>
+  </header>
+
+  <main>
+    
+    <section id="portfolio" class="tab-content">
+      <div class="portfolio-nav">
+        <button class="sub-btn" data-sub="about">About Me</button>
+        <button class="sub-btn" data-sub="projects">Projects</button>
+        <button class="sub-btn" data-sub="contact">Contact</button>
+      </div>
+      <div id="portfolio-display" class="portfolio-display">
+        <p>Click a section above 👆</p>
+      </div>
+
+      <div id="about" class="portfolio-section hidden">
+        <h3>About Me</h3>
+        <p>Hey, I'm Ceo 🚀 — a student exploring coding, design, and building cool stuff with style.</p>
+      </div>
+
+      <div id="projects" class="portfolio-section hidden">
+        <h3>Projects</h3>
+        <ul>
+          <li>🔥 Anti-Sleep Alarm System (Team Project)</li>
+          <li>💻 Portfolio Website with Dark Theme</li>
+          <li>📚 To-Do List Web App</li>
+        </ul>
+      </div>
+
+      <div id="contact" class="portfolio-section hidden">
+        <h3>Contact Me</h3>
+        <form id="contactForm">
+          <input type="text" id="contactName" placeholder="Your Name" required>
+          <input type="email" id="contactEmail" placeholder="Your Email" required>
+          <textarea id="contactMessage" placeholder="Your Message" required></textarea>
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+   
+    <section id="todo" class="tab-content hidden">
+      <h2>To-Do List ✅</h2>
+      <input type="text" id="taskInput" placeholder="Enter task...">
+      <button id="addTaskBtn">Add</button>
+      <ul id="taskList"></ul>
+    </section>
+
+   
+    <section id="products" class="tab-content hidden">
+      <h2>Products 🛒</h2>
+      <div class="controls">
+        <label>Filter:
+          <select id="filterCategory">
+            <option value="All">All</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Clothing">Clothing</option>
+            <option value="Books">Books</option>
+          </select>
+        </label>
+        <label>Sort:
+          <select id="sortPrice">
+            <option value="none">None</option>
+            <option value="low">Low → High</option>
+            <option value="high">High → Low</option>
+          </select>
+        </label>
+      </div>
+      <table>
+        <thead>
+          <tr>
+            <th>Product</th>
+            <th>Category</th>
+            <th>Price ($)</th>
+          </tr>
+        </thead>
+        <tbody id="productTable"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="script1.js"></script>
+</body>
+</html>
